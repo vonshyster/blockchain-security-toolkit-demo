@@ -1,0 +1,16 @@
+# Example wallet list format
+# Add one wallet address per line
+# Lines starting with # are comments
+
+# Example addresses (these are random examples, replace with real addresses)
+7xJ9F2HaK3mF8vN9pQ2rL4bS6cT1dY8wZ3hX5gR9jA2k
+9kR2L3mN4pQ5rS6tU7vW8xY9zA1bC2dE3fG4hH5iJ6k
+
+# You can add comments between addresses
+# This makes it easy to organize by source
+
+# Twitter entries
+# ...
+
+# Discord entries
+# ...

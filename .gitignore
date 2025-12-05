@@ -1,0 +1,10 @@
+node_modules/
+*.json
+wallets.txt
+airdrop-*.txt
+sybil-*.txt
+flagged-*.txt
+risk-analysis.json
+.env
+*.log
+.DS_Store
